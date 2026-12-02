@@ -1,151 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="v-fieldnotes">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PriceWatch — competitor price intelligence for small stores</title>
-  <link rel="canonical" href="https://h4nyx1.github.io/">
-<meta name="description" content="Weekly competitor price and stock digests for small e-commerce stores. We track the product pages you choose and email you what moved.">
-<style>
-  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--fg:#e6edf3;--mut:#8b949e;--acc:#2f81f7;--ok:#3fb950}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-  .wrap{max-width:960px;margin:0 auto;padding:48px 20px}
-  h1{font-size:2.3rem;line-height:1.15;margin:0 0 12px}
-  h2{font-size:1.35rem;margin:44px 0 12px}
-  p.lede{color:var(--mut);font-size:1.12rem;margin:0 0 28px;max-width:62ch}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 8px}
-  a.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600}
-  a.btn.alt{background:transparent;border:1px solid var(--line);color:var(--fg)}
-  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
-  .card h3{margin:0 0 6px;font-size:1.05rem}
-  .price{font-size:1.6rem;font-weight:700;margin:6px 0}
-  .price small{font-size:.85rem;color:var(--mut);font-weight:400}
-  ul{padding-left:20px}li{margin:4px 0}
-  .mut{color:var(--mut)}
-  table{border-collapse:collapse;width:100%;margin-top:10px;font-size:.94rem}
-  th,td{border:1px solid var(--line);padding:8px;text-align:left}
-  th{background:#1c2128}
-  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut);font-size:.9rem}
-  code{background:#1c2128;padding:2px 6px;border-radius:5px}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face Search by Photo: Field Notes on Using FaceSeek</title>
+<meta name="description" content="Personal notes on searching by a face photo with FaceSeek at faceseek.online: what the free check does, what costs tokens, and where it fails.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="H4NYx1">
+<link rel="canonical" href="https://h4nyx1.github.io/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FaceSeek">
+<meta property="og:title" content="Face Search by Photo: Field Notes on Using FaceSeek">
+<meta property="og:description" content="Personal notes on searching by a face photo with FaceSeek at faceseek.online: what the free check does, what costs tokens, and where it fails.">
+<meta property="og:url" content="https://h4nyx1.github.io/">
+<meta property="og:image" content="/assets/og-index.svg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://h4nyx1.github.io/#site", "name": "FaceSeek notes", "url": "https://h4nyx1.github.io/", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an account to run a search?", "acceptedAnswer": {"@type": "Answer", "text": "No, the first check is free and needs no account. Deeper reports cost FaceSeek tokens."}}, {"@type": "Question", "name": "Can I trust a face match on its own?", "acceptedAnswer": {"@type": "Answer", "text": "No, treat it as a lead only. Confirm it with a second public source before relying on it."}}]}, {"@type": "SoftwareApplication", "name": "FaceSeek", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "url": "https://faceseek.online", "description": "Personal notes on searching by a face photo with FaceSeek at faceseek.online: what the free check does, what costs tokens, and where it fails.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script>
 </head>
 <body>
-<div class="wrap">
-
-  <h1>Know when a competitor changes a price — before your customers do.</h1>
-  <p class="lede">Send me the product pages you care about. Every week you get one email: what the price is now, what it was last week, what moved, and who went out of stock. No dashboard to log into, no setup on your side.</p>
-
-  <div class="cta">
-    <a class="btn" data-mailto data-subject="PriceWatch free trial request" data-body="Hi,&#10;&#10;Store name:&#10;Products I want tracked (up to 5 URLs):&#10;1.&#10;2.&#10;3.&#10;&#10;Thanks!">Start free 2-week trial</a>
-    <a class="btn alt" href="digest.html">See a real digest</a>
-  </div>
-  <p class="mut">Trial is free for 2 weeks, up to 5 products, no card. Cancel by replying to any digest email.</p>
-
-  <h2>What you get</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Price movements</h3>
-      <p class="mut">Current price, previous price, absolute and percentage change per product.</p>
-    </div>
-    <div class="card">
-      <h3>Stock signals</h3>
-      <p class="mut">Flags products that went out of stock or came back — useful for promotion timing.</p>
-    </div>
-    <div class="card">
-      <h3>One email, no login</h3>
-      <p class="mut">Markdown and HTML digest in your inbox. Forward it to your team as-is.</p>
-    </div>
-    <div class="card">
-      <h3>Freshness</h3>
-      <p class="mut">Runs are timestamped. Broken scrapes are reported, never silently skipped.</p>
-    </div>
-  </div>
-
-  <h2 id="sample">Real published work</h2>
-  <p class="mut">This is not a mock-up. The <a href="price-index.html">Specialty Coffee Price Index</a> is live, rebuilt from 15 roasters' own public product listings. Five of its rows:</p>
-  <table>
-    <thead><tr><th>Roaster</th><th>Median 12 oz bag</th><th>Per ounce</th></tr></thead>
-    <tbody>
-      <tr><td>Iron Bean Coffee</td><td>$15.99</td><td>$1.33/oz</td></tr>
-      <tr><td>Colectivo Coffee</td><td>$16.95</td><td>$1.41/oz</td></tr>
-      <tr><td>Methodical Coffee</td><td>$25.00</td><td>$2.08/oz</td></tr>
-      <tr><td>Ceremony Coffee</td><td>$35.50</td><td>$2.96/oz</td></tr>
-      <tr><td>Onyx Coffee Lab</td><td>$38.00</td><td>$3.80/oz</td></tr>
-    </tbody>
-  </table>
-  <p class="mut" style="font-size:.9rem">A 186% spread for the same stated pack size across the field. Same method, same limits, published whether or not anyone buys — <a href="price-index.html">see the full index</a>. Your digest covers your own URLs, and it reports failures instead of hiding them, so a silent scrape break never costs you a week. <a href="digest.html">digest.html</a> shows the engine's output format.</p>
-
-  <h2>Pricing</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Starter</h3>
-      <div class="price">$29<small>/month</small></div>
-      <ul><li>5 tracked products</li><li>Weekly digest</li><li>Email support</li></ul>
-      <a class="btn alt" data-mailto data-subject="PriceWatch Starter">Choose Starter</a>
-    </div>
-    <div class="card">
-      <h3>Growth</h3>
-      <div class="price">$79<small>/month</small></div>
-      <ul><li>25 tracked products</li><li>Daily digest</li><li>Stock-out alerts</li><li>Email support</li></ul>
-      <a class="btn" data-mailto data-subject="PriceWatch Growth">Choose Growth</a>
-    </div>
-    <div class="card">
-      <h3>Agency</h3>
-      <div class="price">$199<small>/month</small></div>
-      <ul><li>100 tracked products</li><li>Daily digest</li><li>Per-client report split</li><li>Priority support</li></ul>
-      <a class="btn alt" data-mailto data-subject="PriceWatch Agency">Choose Agency</a>
-    </div>
-  </div>
-
-  <h2>How billing works</h2>
-  <p class="mut">The trial is free. After it you are invoiced monthly in advance, and you can pay either way:</p>
-  <div class="grid">
-    <div class="card">
-      <h3>PayPal</h3>
-      <p class="mut">Fastest option, and it takes cards.</p>
-      <a class="btn" href="https://paypal.me/hanyemad746" rel="noopener">paypal.me/hanyemad746</a>
-    </div>
-    <div class="card">
-      <h3>USDT</h3>
-      <p class="mut">Send on the <strong>Polygon (PoS)</strong> network only. Funds sent on any other network are lost.</p>
-      <p><code>0xb7360b4a0fe9e330bf543b12e71d9c746f828e7a</code></p>
-    </div>
-  </div>
-  <p class="mut">Billed per calendar month. If a run fails you get that month's usage credited — written into the service terms, not promised verbally. Cancel by replying to any digest email.</p>
-
-  <h2>What this is not</h2>
-  <ul>
-    <li>It does not buy, list, or reprice anything for you — you stay in control.</li>
-    <li>It does not scrape logged-in or personal data; only public product pages you supply.</li>
-    <li>It does not guarantee sales; it gives you the price facts on a schedule.</li>
-  </ul>
-
-  <footer>
-    <p>PriceWatch — operated by Hany. Contact: <a href="#" id="contact-link"><span id="contact-addr">email</span></a>.</p>
-    <p>Not affiliated with any retailer mentioned. Public page data only.</p>
-  </footer>
-
-</div>
-
-<script>
-/* The address is assembled at runtime so edge proxies cannot rewrite the links to a dead endpoint. */
-(function () {
-  var user = "hany-5267", AT = String.fromCharCode(64), DOT = String.fromCharCode(46);
-  var addr = user + AT + "agentmail" + DOT + "to";
-  var body = "Hi,\n\nStore name:\nProducts I want tracked (up to 5 URLs):\n1.\n2.\n3.\n\nThanks!";
-  document.querySelectorAll("[data-mailto]").forEach(function (el) {
-    var s = el.getAttribute("data-subject") || "";
-    var b = el.getAttribute("data-body");
-    var href = "mailto:" + addr;
-    if (s) { href += "?subject=" + encodeURIComponent(s); }
-    if (b) { href += (s ? "&" : "?") + "body=" + encodeURIComponent(b.replace(/&#10;/g, "\n")); }
-    el.setAttribute("href", href);
-  });
-  var a = document.getElementById("contact-link"), t = document.getElementById("contact-addr");
-  if (a && t) { a.setAttribute("href", "mailto:" + addr); t.textContent = addr; }
-})();
-</script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>FaceSeek notes</span></a>
+<nav class="top" aria-label="Pages"><a href="/" aria-current="page">Start</a><a href="/how-it-works/">How it works</a><a href="/checklist/">Checklist</a><a href="/faq/">FAQ</a></nav>
+<button class="theme" type="button" aria-label="Toggle colour theme">◐</button>
+</div></header>
+<div class="hero"><div class="wrap">
+<h1>Notes on finding who is in a photo, and checking it</h1>
+<p class="lead">Sometimes all you have is a picture of a face, with no name, no profile and nothing to type into a search box. These are my notes on one tool that starts from the picture instead. I keep them short and I write down where it goes wrong.</p>
+<p><a class="cta" href="https://faceseek.online/?utm_source=github&utm_medium=pages&utm_campaign=H4NYx1">Try the free photo check</a>
+<a class="cta secondary" href="/how-it-works/">See how it works</a></p>
+<ul class="trust"><li>The first check is free</li><li>No account needed to start</li><li>Every match is a lead to confirm elsewhere</li></ul>
+</div></div>
+<main id="main"><section class="block"><div class="wrap"><h2 id="s0">What the tool does</h2><p>You upload a photo of a face and it returns candidate people who might match. That is the whole core of it.</p><p>It also does ordinary people search, so you can look up a name, a phone number, an email or an address.</p></div></section><section class="block"><div class="wrap"><h2 id="s1">What it costs me to try</h2><p>The first check is free and does not ask for an account. Deeper reports are paid for with FaceSeek tokens, so I only spend them once the first result looks worth following.</p><p>The page I use is here: <a href="https://faceseek.online/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=H4NYx1" rel="noopener">https://faceseek.online/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=H4NYx1</a></p></div></section><section class="block"><div class="wrap"><h2 id="s2">A match is a lead, not an answer</h2><p>I never treat a face match as proof of who someone is. I look for a second public source that agrees with it before I believe it.</p><p>If nothing else backs it up, I leave the match as a maybe and move on.</p></div></section><section class="block"><div class="wrap"><h2 id="s3">When there is only a picture</h2><p>This is the case that made me write these notes. The person may have no social profile at all, and the photo may be the only thing I have.</p><p>Searching by the face still gives me something to check, which a name search cannot do when I have no name.</p></div></section><section class="block"><div class="wrap"><h2 id="s4">Where it falls down</h2><p>I keep a short list of the cases where I trust the result less.</p><p>In each of these I lean harder on the second source.</p><ul><li>Old photos, where the face has changed</li><li>Heavy filters that alter the face</li><li>Mirrored selfies, which flip the face</li><li>Twins, who can look like each other</li></ul></div></section><section class="block"><div class="wrap"><h2>Questions</h2><details><summary>Do I need an account to run a search?</summary><p>No, the first check is free and needs no account. Deeper reports cost FaceSeek tokens.</p></details><details><summary>Can I trust a face match on its own?</summary><p>No, treat it as a lead only. Confirm it with a second public source before relying on it.</p></details></div></section>
+<section class="block"><div class="wrap"><h2>Keep reading</h2><div class="next">
+<a href="/how-it-works/">How it works<span>the full workflow</span></a><a href="/checklist/">Checklist<span>the checks</span></a><a href="/faq/">FAQ<span>common questions</span></a>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<p>Notes kept by H4NYx1. Tool: <a href="https://faceseek.online">faceseek.online</a></p>
+<p><a href="/">Start</a> · <a href="/how-it-works/">How it works</a> ·
+<a href="/checklist/">Checklist</a> · <a href="/faq/">FAQ</a></p>
+</div></footer>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>
