@@ -219,7 +219,7 @@ async function copyText(t){try{await navigator.clipboard.writeText(t);toast(lang
 function qrSvg(text){try{const q=qrcode(0,"M");q.addData(text);q.make();return q.createSvgTag({cellSize:5,margin:8,scalable:true})}catch(e){return ""}}
 const T={
 ar:{dir:"rtl",brand:"وصلة",login:"دخول",signup:"ابدأ مجانًا",dashboard:"لوحة التحكم",logout:"خروج",pricing:"الأسعار",how:"إزاي بتشتغل؟",
-heroBadge:"للبائعين الصغيرين في مصر والمنطقة",heroH1:"بيع على واتساب، من غير ",heroH2:"لخبطة الرسايل",heroAr:"متجرك على واتساب في ٥ دقائق",heroSub:"اعمل صفحة فيها منتجاتك وأسعارها، العميل يختار منها والأوردر يوصلك على واتساب جاهز بكل تفاصيله: المنتجات، العنوان، وطريقة الدفع.",
+heroBadge:"For small sellers in Egypt & MENA",heroH1:"Sell on WhatsApp, not in ",heroH2:"DM chaos",heroAr:"متجرك على واتساب في ٥ دقائق",heroSub:"اعمل صفحة فيها منتجاتك وأسعارها، العميل يختار منها والأوردر يوصلك على واتساب جاهز بكل تفاصيله: المنتجات، العنوان، وطريقة الدفع.",
 startFree:"ابدأ مجانًا",seeHow:"شوف إزاي بتشتغل",heroNote:"أول ١٢ منتج مجانًا · صفر عمولة على طلبات واتساب · من غير موقع ولا سجل تجاري",
 phoneHead:"واتساب · أوردر جديد",phoneOrder:"أوردر جديد — مخبز نور",phoneItem1:"٢ × علبة كنافة — ٣٦٠ جنيه",phoneItem2:"١ × كوكيز بالتمر — ١٢٠ جنيه",phoneTotal:"الإجمالي: ٤٨٠ جنيه",phoneAddr:"التوصيل: المعادي، القاهرة",phoneReply:"اتأكد! الأوردر في الطريق 🚚",
 howH:"إزاي بتشتغل؟",stepWord:"خطوة",
@@ -405,10 +405,9 @@ const icons=["📦","🔗","💬"];
 return header()+`
 <div class="hero"><div class="wrap hero-grid">
 <div>
-<span class="hero-badge">${t("heroBadge")}</span>
-<h1>${t("heroH1")}<span class="hl">${t("heroH2")}</span></h1>
-<p class="arline">${t("heroAr")}</p>
-<p class="sub">${t("heroSub")}</p>
+<span class="hero-badge" dir="ltr">${t("heroBadge")}</span>
+<h1 dir="ltr">${t("heroH1")}<span class="hl">${t("heroH2")}</span></h1>
+<p class="arline" dir="rtl" lang="ar">${t("heroAr")}</p>
 <div class="cta"><a class="btn" href="${startHref()}">${t("startFree")}</a>
 <a class="btn ghost" href="#how" onclick="event.preventDefault();document.getElementById('how').scrollIntoView({behavior:'smooth'})">${t("seeHow")}</a></div>
 <p class="note">${t("heroNote")}</p>
