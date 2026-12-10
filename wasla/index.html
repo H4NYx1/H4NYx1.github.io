@@ -297,13 +297,13 @@ haveCode:"عندك كود تفعيل؟",codePh:"اكتب الكود هنا",acti
 cardOpt:"كارت من بره مصر",cardBtn:"ادفع 19$ بالكارت",cardNote:"هيوصلك كود التفعيل في ملف التحميل بعد الدفع.",
 search:"دور على منتج…",all:"الكل",addCart:"ضيف للسلة",subtotal:"المجموع",delFeeL:"التوصيل",total:"الإجمالي",
 freeDel:"توصيل مجاني ✓",addMore:"ضيف بـ",addMore2:"كمان والتوصيل يبقى مجاني",
-checkout:"كمّل الأوردر",address:"عنوان التوصيل بالتفصيل",addressPh:"الشارع، العمارة، الشقة، علامة مميزة…",
+checkout:"كمّل الأوردر",contact:"رقم الموبايل للتواصل",contactShown:"هنكلمك على",address:"عنوان التوصيل بالتفصيل",addressPh:"الشارع، العمارة، الشقة، علامة مميزة…",
 payHow:"هتدفع إزاي؟",codNote:"هتدفع كاش لما الأوردر يوصلك.",sendMoney:"ابعت الفلوس على",
 needShot:"ارفع سكرين شوت التحويل عشان نكمل",shotDone:"السكرين شوت جاهزة ✓",orderBtn:"ابعت الأوردر على واتساب",
-needAddress:"اكتب عنوان التوصيل الأول",needPay:"اختار طريقة الدفع",needShotFirst:"ارفع سكرين شوت التحويل الأول",
+needAddress:"اكتب عنوان التوصيل الأول",needContact:"اكتب رقم موبايل صحيح للتواصل الأول",needPay:"اختار طريقة الدفع",needShotFirst:"ارفع سكرين شوت التحويل الأول",
 cartEmpty:"سلتك فاضية، اختار منتجاتك الأول.",shopEmpty:"المتجر ده لسه بيجهز منتجاته، تعالى تاني قريب.",
 shopNotFound:"المتجر ده مش موجود.",madeWith:"اتعمل بـ",backHome:"الصفحة الرئيسية",backBuilder:"← ارجع للوحة التحكم",
-orderHello:"أهلًا، عايز أطلب:",orderSub:"المجموع:",orderDel:"التوصيل:",orderTotal:"الإجمالي:",orderPay:"طريقة الدفع:",orderShot:"سكرين شوت التحويل:",orderAddr:"عنوان التوصيل:",
+orderHello:"أهلًا، عايز أطلب:",orderSub:"المجموع:",orderDel:"التوصيل:",orderTotal:"الإجمالي:",orderPay:"طريقة الدفع:",orderShot:"سكرين شوت التحويل:",orderAddr:"عنوان التوصيل:",orderContact:"رقم التواصل:",
 freeWord:"مجاني",uploading:"بنرفع…",loading:"بنحمّل…",toDark:"الوضع الليلي",toLight:"الوضع النهاري"},
 en:{dir:"ltr",brand:"Wasla",login:"Log in",signup:"Start free",dashboard:"Dashboard",logout:"Log out",pricing:"Pricing",how:"How it works",
 navHome:"Home",navBuilder:"Builder",navStore:"Storefront",navOps:"Ops",opsH:"Your shop ops",opsSub:"Your shop views and WhatsApp orders in one place.",opsLogin:"Log in to see your shop ops.",seeStore:"See the storefront",chip1:"Free up to 12 products",chip2:"Arabic + English, full RTL",chip3:"Orders land in your WhatsApp",chip4:"Vodafone Cash, InstaPay, Telda & cash on delivery",prevShop:"Your shop",prevSub:"Your products will appear here once you add them",
@@ -354,13 +354,13 @@ haveCode:"Have an unlock code?",codePh:"Enter the code here",activate:"Activate"
 cardOpt:"Card from outside Egypt",cardBtn:"Pay $19 by card",cardNote:"Your unlock code arrives in the download file after payment.",
 search:"Search products…",all:"All",addCart:"Add to cart",subtotal:"Subtotal",delFeeL:"Delivery",total:"Total",
 freeDel:"Free delivery ✓",addMore:"Add",addMore2:"more for free delivery",
-checkout:"Checkout",address:"Full delivery address",addressPh:"Street, building, apartment, landmark…",
+checkout:"Checkout",contact:"Contact number",contactShown:"Carrier will call",address:"Full delivery address",addressPh:"Street, building, apartment, landmark…",
 payHow:"How will you pay?",codNote:"Pay in cash when your order arrives.",sendMoney:"Send the money to",
 needShot:"Upload the payment screenshot to continue",shotDone:"Screenshot ready ✓",orderBtn:"Send order on WhatsApp",
-needAddress:"Enter your delivery address first",needPay:"Choose a payment method",needShotFirst:"Upload the payment screenshot first",
+needAddress:"Enter your delivery address first",needContact:"Enter a valid contact number first",needPay:"Choose a payment method",needShotFirst:"Upload the payment screenshot first",
 cartEmpty:"Your cart is empty — pick some products first.",shopEmpty:"This shop is still adding products. Check back soon.",
 shopNotFound:"This shop doesn't exist.",madeWith:"Made with",backHome:"Home",backBuilder:"← Back to Builder",
-orderHello:"Hello, I'd like to order:",orderSub:"Subtotal:",orderDel:"Delivery:",orderTotal:"Total:",orderPay:"Payment method:",orderShot:"Payment screenshot:",orderAddr:"Delivery address:",
+orderHello:"Hello, I'd like to order:",orderSub:"Subtotal:",orderDel:"Delivery:",orderTotal:"Total:",orderPay:"Payment method:",orderShot:"Payment screenshot:",orderAddr:"Delivery address:",orderContact:"Contact number:",
 freeWord:"Free",uploading:"Uploading…",loading:"Loading…",toDark:"Dark mode",toLight:"Light mode"}};
 const t=k=>(T[lang]&&T[lang][k])||T.en[k]||k;
 function setLang(l){lang=l;saveSetting("wasla-lang",l);document.documentElement.lang=l;document.documentElement.dir=T[l].dir;render()}
@@ -443,7 +443,7 @@ else if(local.length>6)grouped=local.replace(/(\d{3})(?=\d)/g,"$1 ").trim();
 return `+${norm.country.dial} ${grouped}`}
 function phoneHintText(norm,kind){
 if(!norm.full)return "";
-const label=kind==="orders"?t("ordersGo"):t("payNumShown");
+const label=kind==="orders"?t("ordersGo"):kind==="contact"?t("contactShown"):t("payNumShown");
 return `${label} <b>${esc(formatFullPhone(norm))}</b>`}
 function phoneFieldHTML(id,stored,kind){
 const parsed=parseStoredPhone(stored);
@@ -954,6 +954,7 @@ return `<div class="cartbar"><div class="totals">
 </div></div>
 <div class="checkout panel"><h3>${t("checkout")}</h3>
 <label>${t("address")}</label><textarea id="co-address" rows="2" placeholder="${t("addressPh")}"></textarea>
+<label>${t("contact")}</label>${phoneFieldHTML("co-contact","","contact")}
 <label>${t("payHow")}</label>
 <div class="paypick">${opts.map(o=>`<button class="${payMethod===o.m?"sel":""}" onclick="pickPay('${o.m}')">${o.label}
 ${o.detail?`<small>${t("sendMoney")}: ${esc(o.detail)}</small>`:""}${o.m==="cod"?`<small>${t("codNote")}</small>`:""}</button>`).join("")}</div>
@@ -965,8 +966,12 @@ ${needShot?`<label>${t("needShot")}</label><input type="file" accept="image/*" o
 <div class="msg" id="co-msg"></div></div>`}
 function pickPay(m){payMethod=m;if(m==="cod"||m==="telda")shotUrl=shotUrl;
 const addr=document.getElementById("co-address")?.value||"";
+const contact=document.getElementById("co-contact")?.value||"";
+const contactCountry=document.getElementById("co-contact-country")?.value||"";
 document.getElementById("cartzone").innerHTML=cartHTML();
-const a=document.getElementById("co-address");if(a)a.value=addr}
+const a=document.getElementById("co-address");if(a)a.value=addr;
+const c=document.getElementById("co-contact"),cs=document.getElementById("co-contact-country");
+if(c&&contact){c.value=contact;if(cs&&contactCountry)cs.value=contactCountry;updatePhonePreview("co-contact")}}
 async function uploadShot(input){
 const file=input.files[0];if(!file)return;
 const st=document.getElementById("shot-status");st.textContent=t("uploading");
@@ -978,6 +983,8 @@ const address=document.getElementById("co-address").value.trim();
 const opts=payOptions();const sel=opts.find(o=>o.m===payMethod);
 const fail=m=>{msg.className="msg err";msg.textContent=m};
 if(!address)return fail(t("needAddress"));
+const contactNorm=updatePhonePreview("co-contact");
+if(!contactNorm.full||contactNorm.local.length<contactNorm.country.min||contactNorm.local.length>contactNorm.country.max)return fail(t("needContact"));
 if(!sel)return fail(t("needPay"));
 if(sel.shot&&!shotUrl)return fail(t("needShotFirst"));
 const{sub,fee,total}=cartTotals();
@@ -990,6 +997,7 @@ lines.push(`${t("orderTotal")} ${money(total)}`);
 lines.push(`${t("orderPay")} ${sel.label}`);
 if(shotUrl&&(sel.m==="vodafone"||sel.m==="instapay"))lines.push(`${t("orderShot")} ${shotUrl}`);
 lines.push(`${t("orderAddr")} ${address}`);
+lines.push(`${t("orderContact")} ${formatFullPhone(contactNorm)}`);
 sb.from("shop_events").insert({shop_id:shop.id,type:"whatsapp_click"}).then(()=>{});
 const num=(shop.whatsapp||"").replace(/[^0-9]/g,"");
 window.open(`https://wa.me/${num}?text=${encodeURIComponent(lines.join("\n"))}`,"_blank")}
