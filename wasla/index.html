@@ -246,6 +246,64 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--bright);border-c
 .picbox .nopic{color:var(--mut);padding:26px 0;font-size:15px}
 .picbtns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px}
 .proditem .noimgthumb{width:56px;height:56px;border-radius:.8rem;background:var(--noimg-bg);color:var(--brand-text);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;flex:none}
+
+.pcard{cursor:pointer}
+.pcard .qty button,.pcard .btn{cursor:pointer}
+.cartfab{position:fixed;top:12px;inset-inline-start:12px;z-index:65;width:48px;height:48px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,.2);cursor:pointer}
+.cartfab svg{display:block}
+.cartbadge{position:absolute;top:-5px;inset-inline-end:-5px;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--bright);color:var(--onbright);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;border:2px solid var(--card)}
+.drawerwrap{position:fixed;inset:0;z-index:80;display:none}
+.drawerwrap.open{display:block}
+.drawerbg{position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.drawer{position:absolute;top:0;bottom:0;inset-inline-start:0;width:min(400px,92vw);background:var(--bg);color:var(--ink);box-shadow:0 0 40px rgba(0,0,0,.35);display:flex;flex-direction:column;animation:drawerIn .22s ease}
+@keyframes drawerIn{from{transform:translateX(-30px);opacity:.4}to{transform:none;opacity:1}}
+[dir=rtl] .drawer{animation-name:drawerInR}
+@keyframes drawerInR{from{transform:translateX(30px);opacity:.4}to{transform:none;opacity:1}}
+.drawerhead{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawerhead h3{font-size:20px;font-weight:900}
+.drawerclose{width:38px;height:38px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:17px;font-weight:900}
+.drawerbody{flex:1;overflow-y:auto;padding:14px 20px}
+.drawerfoot{border-top:1px solid var(--line);padding:16px 20px 22px;background:var(--card)}
+.citem{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:1rem;padding:10px;margin-bottom:10px;background:var(--card)}
+.citem img{width:58px;height:58px;object-fit:cover;border-radius:.8rem;background:var(--img-bg);flex:none}
+.citem .noimgthumb{width:58px;height:58px;border-radius:.8rem;background:var(--noimg-bg);color:var(--brand-text);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;flex:none}
+.citem .grow{flex:1;min-width:0}
+.citem .qty{margin-top:4px}
+.citem .qty button{width:30px;height:30px}
+.citem .rm{background:none;border:0;color:var(--err);font-weight:800;font-size:13px;padding:4px}
+.prodpage{max-width:640px;margin:0 auto;padding:74px 20px 50px}
+.backshop{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--brand-text);margin-bottom:14px;cursor:pointer;background:none;border:0;font-size:15px;padding:0}
+.gallery{position:relative;border-radius:1.5rem;overflow:hidden;border:1px solid var(--line);background:var(--img-bg)}
+.gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gtrack::-webkit-scrollbar{display:none}
+.gslide{flex:0 0 100%;scroll-snap-align:start}
+.gslide img{width:100%;height:min(62vw,420px);object-fit:cover;display:block;background:var(--img-bg)}
+.gslide .noimg{height:min(62vw,420px);display:flex;align-items:center;justify-content:center;background:var(--noimg-bg);color:var(--brand-text);font-size:72px;font-weight:900}
+.gdots{position:absolute;bottom:12px;left:0;right:0;display:flex;gap:6px;justify-content:center;pointer-events:none}
+.gdots i{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.55);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.gdots i.on{background:#fff;width:22px}
+.gthumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:2px}
+.gthumbs button{flex:none;width:62px;height:62px;border-radius:.8rem;overflow:hidden;border:2.5px solid transparent;padding:0;background:var(--img-bg);cursor:pointer}
+.gthumbs button.on{border-color:var(--bright)}
+.gthumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.prodinfo{margin-top:18px}
+.prodinfo h1{font-size:27px;font-weight:900;line-height:1.3}
+.prodinfo .pr{font-weight:900;color:var(--brand-text);font-size:24px;margin-top:6px}
+.prodinfo .old{color:var(--mut);text-decoration:line-through;font-size:16px;font-weight:400}
+.prodinfo .desc{color:var(--mut);margin-top:12px;line-height:1.75;white-space:pre-wrap}
+.prodbuy{display:flex;gap:12px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.prodbuy .qty{margin-top:0}
+.prodbuy .qty button{width:42px;height:42px;font-size:21px}
+.prodbuy .btn{flex:1;min-width:180px}
+.incartnote{color:var(--brand-text);font-weight:800;font-size:14px;margin-top:10px}
+.picgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.picthumb{position:relative;border-radius:1rem;overflow:hidden;border:2px solid var(--line);background:var(--img-bg)}
+.picthumb.cover{border-color:var(--bright)}
+.picthumb img{width:100%;height:96px;object-fit:cover;display:block}
+.coverbadge{position:absolute;top:6px;inset-inline-start:6px;background:var(--bright);color:var(--onbright);border-radius:99px;padding:1px 10px;font-size:11px;font-weight:900}
+.picacts{display:flex;flex-wrap:wrap;gap:4px;padding:6px;background:var(--card)}
+.picacts button{flex:1 1 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:.6rem;padding:4px 6px;font-size:11px;font-weight:800;cursor:pointer;white-space:nowrap}
+.picacts button:hover{border-color:var(--bright)}
 .madewith{text-align:center;color:var(--mut);font-size:13px;padding:22px 0 34px}
 .shop-theme.standalone{min-height:100vh;padding-bottom:10px}
 .shop-controls{position:fixed;top:12px;inset-inline-end:12px;z-index:60;display:flex;gap:8px;align-items:center}
@@ -319,7 +377,7 @@ payMethods:"طرق الدفع اللي بتقبلها",payHint:"شغل بس ال
 vc:"فودافون كاش",vcNum:"رقم فودافون كاش",ip:"إنستا باي",ipAddr:"عنوان إنستا باي",telda:"تيلدا",teldaUser:"يوزر تيلدا",cod:"كاش عند الاستلام",
 delivery:"التوصيل",delFee:"رسوم التوصيل (٠ = مجاني)",freeAbove:"توصيل مجاني من مبلغ (سيبه فاضي لو مفيش)",
 myProducts:"منتجاتي",addProduct:"ضيف منتج",editProduct:"عدل المنتج",pName:"اسم المنتج",pPrice:"السعر",pOld:"السعر قبل الخصم (اختياري)",
-pCat:"التصنيف (مثال: حلويات)",pDesc:"وصف المنتج",pImg:"لينك صورة المنتج (اختياري)",pImgUp:"أو ارفع صورة",pPicture:"صورة المنتج",addPic:"📷 ضيف صورة المنتج",replacePic:"غيّر الصورة",removePic:"امسح الصورة",noPic:"لسه مفيش صورة — اضغط الزر واختار من معرض الصور أو الكاميرا",pImgUrl:"أو الصق لينك صورة",inStock:"متوفر",outStock:"خلصان",
+pCat:"التصنيف (مثال: حلويات)",pDesc:"وصف المنتج",pImg:"لينك صورة المنتج (اختياري)",pImgUp:"أو ارفع صورة",pPicture:"صور المنتج (لحد ٥ صور)",addPic:"📷 ضيف صور",replacePic:"غيّر الصورة",removePic:"امسح",noPic:"لسه مفيش صور — اضغط الزر واختار من معرض الصور أو الكاميرا، تقدر تختار أكتر من صورة",pImgUrl:"أو الصق لينك صورة وضيفها",coverPic:"الغلاف",makeCover:"خليها الغلاف",picMax:"الحد الأقصى ٥ صور للمنتج",inStock:"متوفر",outStock:"خلصان",
 add:"ضيف",update:"حدث",cancel:"إلغاء",edit:"تعديل",del:"امسح",confirmDel:"متأكد إنك عايز تمسح المنتج ده؟",
 limitHit:"وصلت لحد الـ١٢ منتج في الخطة المجانية. هات برو عشان تضيف من غير حد.",
 proH:"وصلة برو",proSub:"٩٠٠ جنيه مرة واحدة، أو 19$ بالكارت. منتجات من غير حد، ومن غير علامتنا على متجرك، وتخطيطات إضافية (قائمة وعرض كبير).",
@@ -329,7 +387,7 @@ shot:"سكرين شوت التحويل",accEmail:"إيميل حسابك في و�
 proofOk:"وصلنا إثبات الدفع ✓ رقم الطلب:",proofOk2:"هنراجعه ونفعّل برو على حسابك. لو اتأخرنا، كلمنا على إنستجرام @wasla_seller.",
 haveCode:"عندك كود تفعيل؟",codePh:"اكتب الكود هنا",activate:"فعّل",codeOk:"برو اتفعّل على حسابك ✓",codeBad:"الكود ده مش صح.",
 cardOpt:"كارت من بره مصر",cardBtn:"ادفع 19$ بالكارت",cardNote:"هيوصلك كود التفعيل في ملف التحميل بعد الدفع.",
-search:"دور على منتج…",all:"الكل",addCart:"ضيف للسلة",subtotal:"المجموع",delFeeL:"التوصيل",total:"الإجمالي",
+search:"دور على منتج…",all:"الكل",addCart:"ضيف للسلة",yourCart:"سلتك",backShop:"ارجع للمتجر",inCart:"في سلتك",removeItem:"امسح",goCheckout:"كمّل الأوردر",cartTitle:"سلة التسوق",subtotal:"المجموع",delFeeL:"التوصيل",total:"الإجمالي",
 freeDel:"توصيل مجاني ✓",addMore:"ضيف بـ",addMore2:"كمان والتوصيل يبقى مجاني",
 checkout:"كمّل الأوردر",contact:"رقم الموبايل للتواصل",contactShown:"هنكلمك على",address:"عنوان التوصيل بالتفصيل",addressPh:"الشارع، العمارة، الشقة، علامة مميزة…",
 payHow:"هتدفع إزاي؟",codNote:"هتدفع كاش لما الأوردر يوصلك.",sendMoney:"ابعت الفلوس على",
@@ -376,7 +434,7 @@ payMethods:"Payment methods you accept",payHint:"Turn on only the methods you wa
 vc:"Vodafone Cash",vcNum:"Vodafone Cash number",ip:"InstaPay",ipAddr:"InstaPay address",telda:"Telda",teldaUser:"Telda username",cod:"Cash on delivery",
 delivery:"Delivery",delFee:"Delivery fee (0 = free)",freeAbove:"Free delivery above amount (leave empty if none)",
 myProducts:"My products",addProduct:"Add product",editProduct:"Edit product",pName:"Product name",pPrice:"Price",pOld:"Price before discount (optional)",
-pCat:"Category (e.g. Sweets)",pDesc:"Product description",pImg:"Product image link (optional)",pImgUp:"or upload an image",pPicture:"Product picture",addPic:"📷 Add product picture",replacePic:"Replace picture",removePic:"Remove picture",noPic:"No picture yet — tap the button to pick from your gallery or camera",pImgUrl:"or paste an image link",inStock:"In stock",outStock:"Sold out",
+pCat:"Category (e.g. Sweets)",pDesc:"Product description",pImg:"Product image link (optional)",pImgUp:"or upload an image",pPicture:"Product pictures (up to 5)",addPic:"📷 Add pictures",replacePic:"Replace picture",removePic:"Remove",noPic:"No pictures yet — tap the button to pick from your gallery or camera, you can pick several",pImgUrl:"or paste an image link and add it",coverPic:"Cover",makeCover:"Make cover",picMax:"Maximum 5 pictures per product",inStock:"In stock",outStock:"Sold out",
 add:"Add",update:"Update",cancel:"Cancel",edit:"Edit",del:"Delete",confirmDel:"Delete this product for good?",
 limitHit:"You've reached the 12-product free limit. Get Pro to add unlimited products.",
 proH:"Wasla Pro",proSub:"EGP 900 one-time, or $19 by card. Unlimited products, no Wasla branding, and extra List & Showcase layouts.",
@@ -386,7 +444,7 @@ shot:"Payment screenshot",accEmail:"Your Wasla account email",submitProof:"Submi
 proofOk:"Payment proof received ✓ Reference:",proofOk2:"We'll review it and activate Pro on your account. If we're slow, DM us on Instagram @wasla_seller.",
 haveCode:"Have an unlock code?",codePh:"Enter the code here",activate:"Activate",codeOk:"Pro is active on your account ✓",codeBad:"That code isn't right.",
 cardOpt:"Card from outside Egypt",cardBtn:"Pay $19 by card",cardNote:"Your unlock code arrives in the download file after payment.",
-search:"Search products…",all:"All",addCart:"Add to cart",subtotal:"Subtotal",delFeeL:"Delivery",total:"Total",
+search:"Search products…",all:"All",addCart:"Add to cart",yourCart:"Your cart",backShop:"Back to shop",inCart:"in your cart",removeItem:"Remove",goCheckout:"Go to checkout",cartTitle:"Shopping cart",subtotal:"Subtotal",delFeeL:"Delivery",total:"Total",
 freeDel:"Free delivery ✓",addMore:"Add",addMore2:"more for free delivery",
 checkout:"Checkout",contact:"Contact number",contactShown:"Carrier will call",address:"Full delivery address",addressPh:"Street, building, apartment, landmark…",
 payHow:"How will you pay?",codNote:"Pay in cash when your order arrives.",sendMoney:"Send the money to",
@@ -803,10 +861,10 @@ ${phoneFieldHTML("f-vc-num",s.vodafone_number,"payment")}</div>
 <div class="picbox"><div id="p-pic-preview"><p class="nopic">${t("noPic")}</p></div>
 <div class="picbtns">
 <button type="button" class="btn small dark" id="p-pic-btn" onclick="document.getElementById('p-file').click()">${t("addPic")}</button>
-<button type="button" class="btn small ghost" id="p-pic-remove" style="display:none" onclick="removeProdPic()">${t("removePic")}</button>
 </div></div>
-<input id="p-file" type="file" accept="image/*" style="display:none" onchange="prodPicChosen(this)">
-<label>${t("pImgUrl")}</label><input id="p-img" dir="ltr" placeholder="https://…" oninput="prodPicUrlTyped(this.value)">
+<input id="p-file" type="file" accept="image/*" multiple style="display:none" onchange="prodPicsChosen(this)">
+<label>${t("pImgUrl")}</label><div class="copyrow"><input id="p-img" dir="ltr" placeholder="https://…">
+<button type="button" class="btn small dark" onclick="addProdPicUrl()">${t("add")}</button></div>
 <div class="toggle"><input type="checkbox" id="p-stock" checked><div class="grow"><b>${t("inStock")}</b></div></div>
 <div style="display:flex;gap:10px;margin-top:14px">
 <button class="btn dark" id="p-submit" onclick="saveProduct()">${t("add")}</button>
@@ -819,9 +877,10 @@ ${s.is_pro?"":`<div class="panel" id="pro-panel"><h3>${t("proH")}</h3><p class="
 <div class="copyrow"><input id="unlock-code" placeholder="${t("codePh")}" dir="ltr">
 <button class="btn small dark" onclick="redeemCode()">${t("activate")}</button></div>
 <div class="msg" id="code-msg"></div></div>`}
-</div>`+footer();updateHeadPreview()}
+</div>`+footer();updateHeadPreview();showProdPics()}
 function prodItemHTML(p){
-return `<div class="proditem">${p.image_url?`<img src="${esc(p.image_url)}" alt="">`:`<div class="noimgthumb">${esc((p.name||"?").slice(0,1))}</div>`}
+const cover=productImages(p)[0];
+return `<div class="proditem">${cover?`<img src="${esc(cover)}" alt="">`:`<div class="noimgthumb">${esc((p.name||"?").slice(0,1))}</div>`}
 <div class="grow"><b>${esc(p.name)}</b> <span class="chip ${p.in_stock?"":"off"}">${p.in_stock?t("inStock"):t("outStock")}</span><br>
 <span style="color:var(--brand-text);font-weight:800">${p.price} ${esc(myShop.currency)}</span>
 ${p.category?`<span style="color:var(--mut)"> · ${esc(p.category)}</span>`:""}</div>
@@ -842,7 +901,7 @@ const layout=document.getElementById("f-layout").value;
 const accent=document.getElementById("f-accent")?document.getElementById("f-accent").value:"#004E2A";
 const items=(dashProducts||[]).slice(0,layout==="showcase"?2:3);
 const samples=items.length?items:[{name:lang==="ar"?"منتج ١":"Product 1",price:100},{name:lang==="ar"?"منتج ٢":"Product 2",price:150},{name:lang==="ar"?"منتج ٣":"Product 3",price:200}].slice(0,layout==="showcase"?2:3);
-box.innerHTML=`<div class="lp-${layout}">${samples.map(p=>`<div class="lpcard">${p.image_url?`<img src="${esc(p.image_url)}" alt="">`:`<div class="lpnoimg" style="color:var(--brand-text)">${esc((p.name||"?").slice(0,1))}</div>`}<div class="lpbody"><b>${esc(p.name)}</b><br><span class="lppr" style="color:var(--brand-text)">${p.price} ${esc(myShop?myShop.currency:"EGP")}</span></div></div>`).join("")}</div>`}
+box.innerHTML=`<div class="lp-${layout}">${samples.map(p=>`<div class="lpcard">${productImages(p)[0]?`<img src="${esc(productImages(p)[0])}" alt="">`:`<div class="lpnoimg" style="color:var(--brand-text)">${esc((p.name||"?").slice(0,1))}</div>`}<div class="lpbody"><b>${esc(p.name)}</b><br><span class="lppr" style="color:var(--brand-text)">${p.price} ${esc(myShop?myShop.currency:"EGP")}</span></div></div>`).join("")}</div>`}
 function updateHeadPreview(){
 const box=document.getElementById("head-preview");if(!box)return;
 const accent=document.getElementById("f-accent").value;
@@ -850,7 +909,7 @@ const font=document.getElementById("f-header-font").value;
 const name=(lang==="ar"?document.getElementById("f-name-ar").value:document.getElementById("f-name-en").value)
 ||document.getElementById("f-name-ar").value||document.getElementById("f-name-en").value||"Wasla · وصلة";
 box.style.cssText=shopHeadStyle({accent_color:accent,header_font:font});
-document.getElementById("head-preview-name").textContent=name;updateLayoutPreview()}
+const hpn=document.getElementById("head-preview-name");if(hpn)hpn.textContent=name;updateLayoutPreview()}
 async function saveSettings(){
 const msg=$("#set-msg");
 const upd={name_ar:$("#f-name-ar").value.trim(),name_en:$("#f-name-en").value.trim(),
@@ -870,14 +929,25 @@ free_delivery_above:fa===""?null:parseFloat(fa)};
 const {error}=await sb.from("shops").update(upd).eq("id",myShop.id);
 if(error){msg.className="msg err";msg.textContent=error.message;return}
 msg.className="msg ok";msg.textContent=t("saved");await loadMyShop()}
-let prodPicFile=null,prodPicUrl="";
-function showProdPic(url){
+let prodPics=[];
+function productImages(p){const arr=Array.isArray(p&&p.image_urls)?p.image_urls.filter(Boolean):[];
+if(arr.length)return arr;return p&&p.image_url?[p.image_url]:[]}
+function showProdPics(){
 const box=document.getElementById("p-pic-preview");if(!box)return;
-box.innerHTML=url?`<img src="${esc(url)}" alt="">`:`<p class="nopic">${t("noPic")}</p>`;
-document.getElementById("p-pic-btn").textContent=url?t("replacePic"):t("addPic");
-document.getElementById("p-pic-remove").style.display=url?"":"none"}
-function removeProdPic(){prodPicFile=null;prodPicUrl="";document.getElementById("p-file").value="";document.getElementById("p-img").value="";showProdPic("")}
-function prodPicUrlTyped(v){prodPicFile=null;document.getElementById("p-file").value="";prodPicUrl=v.trim();showProdPic(prodPicUrl)}
+if(!prodPics.length){box.innerHTML=`<p class="nopic">${t("noPic")}</p>`;return}
+box.innerHTML=`<div class="picgrid">${prodPics.map((pic,i)=>`<div class="picthumb ${i===0?"cover":""}">
+<img src="${esc(pic.preview)}" alt="">${i===0?`<span class="coverbadge">${t("coverPic")}</span>`:""}
+<div class="picacts">${i>0?`<button type="button" onclick="moveProdPic(${i},-1)" aria-label="←">‹</button>
+<button type="button" onclick="makeCoverPic(${i})">${t("makeCover")}</button>`:""}
+${i<prodPics.length-1?`<button type="button" onclick="moveProdPic(${i},1)" aria-label="→">›</button>`:""}
+<button type="button" onclick="removeProdPic(${i})">${t("removePic")}</button></div></div>`).join("")}</div>`}
+function removeProdPic(i){prodPics.splice(i,1);showProdPics()}
+function makeCoverPic(i){const[pic]=prodPics.splice(i,1);prodPics.unshift(pic);showProdPics()}
+function moveProdPic(i,d){const j=i+d;if(j<0||j>=prodPics.length)return;
+[prodPics[i],prodPics[j]]=[prodPics[j],prodPics[i]];showProdPics()}
+function addProdPicUrl(){const inp=document.getElementById("p-img");const v=inp.value.trim();if(!v)return;
+if(prodPics.length>=5){toast(t("picMax"));return}
+prodPics.push({url:v,preview:v});inp.value="";showProdPics()}
 async function compressImage(file){
 try{
 const bmp=await createImageBitmap(file);
@@ -889,17 +959,19 @@ const blob=await new Promise(r=>cv.toBlob(r,"image/jpeg",0.82));
 if(blob&&blob.size)return new File([blob],"product.jpg",{type:"image/jpeg"});
 }catch(e){}
 return file}
-async function prodPicChosen(input){
-const file=input.files[0];if(!file)return;
-prodPicFile=await compressImage(file);prodPicUrl="";document.getElementById("p-img").value="";
-showProdPic(URL.createObjectURL(prodPicFile))}
-function resetProdForm(){editingId=null;prodPicFile=null;prodPicUrl="";showProdPic("");
+async function prodPicsChosen(input){
+const files=[...input.files];input.value="";if(!files.length)return;
+for(const file of files){
+if(prodPics.length>=5){toast(t("picMax"));break}
+const compressed=await compressImage(file);
+prodPics.push({file:compressed,preview:URL.createObjectURL(compressed)});showProdPics()}}
+function resetProdForm(){editingId=null;prodPics=[];showProdPics();
 ["p-name","p-cat","p-price","p-old","p-desc","p-img"].forEach(id=>document.getElementById(id).value="");
 $("#p-file").value="";$("#p-stock").checked=true;
 $("#prod-form-title").textContent=t("addProduct");$("#p-submit").textContent=t("add");$("#p-cancel").style.display="none"}
 function editProduct(id){const p=dashProducts.find(x=>x.id===id);if(!p)return;editingId=id;
 $("#p-name").value=p.name;$("#p-cat").value=p.category||"";$("#p-price").value=p.price;
-$("#p-old").value=p.old_price??"";$("#p-desc").value=p.description||"";$("#p-img").value=p.image_url||"";prodPicFile=null;prodPicUrl=p.image_url||"";document.getElementById("p-file").value="";showProdPic(prodPicUrl);
+$("#p-old").value=p.old_price??"";$("#p-desc").value=p.description||"";$("#p-img").value="";prodPics=productImages(p).map(u=>({url:u,preview:u}));document.getElementById("p-file").value="";showProdPics();
 $("#p-stock").checked=p.in_stock;$("#prod-form-title").textContent=t("editProduct");
 $("#p-submit").textContent=t("update");$("#p-cancel").style.display="";
 document.getElementById("prod-form-title").scrollIntoView({behavior:"smooth"})}
@@ -908,19 +980,23 @@ await sb.from("products").delete().eq("id",id);render()}
 async function saveProduct(){
 const msg=$("#prod-msg");msg.className="msg";
 if(!editingId&&!myShop.is_pro&&dashProducts.length>=12){msg.className="msg err";msg.textContent=t("limitHit");return}
-let img=prodPicUrl||$("#p-img").value.trim();
 try{
-if(prodPicFile){msg.className="msg ok";msg.textContent=t("uploading");
-img=await uploadFile(`products/${session.user.id}`,prodPicFile)}
+const pendingUrl=$("#p-img").value.trim();
+if(pendingUrl&&prodPics.length<5)prodPics.push({url:pendingUrl,preview:pendingUrl});
+const urls=[];
+for(const pic of prodPics.slice(0,5)){
+if(pic.url)urls.push(pic.url);
+else if(pic.file){msg.className="msg ok";msg.textContent=t("uploading");
+urls.push(await uploadFile(`products/${session.user.id}`,pic.file))}}
 const row={shop_id:myShop.id,name:$("#p-name").value.trim(),category:$("#p-cat").value.trim(),
 price:parseFloat($("#p-price").value)||0,old_price:$("#p-old").value===""?null:parseFloat($("#p-old").value),
-description:$("#p-desc").value.trim(),image_url:img||null,in_stock:$("#p-stock").checked};
+description:$("#p-desc").value.trim(),image_url:urls[0]||null,image_urls:urls,in_stock:$("#p-stock").checked};
 if(!row.name){msg.className="msg err";msg.textContent=t("pName");return}
 const res=editingId?await sb.from("products").update(row).eq("id",editingId)
 :await sb.from("products").insert(row);
 if(res.error){msg.className="msg err";
 msg.textContent=res.error.message.includes("FREE_LIMIT")?t("limitHit"):res.error.message;return}
-render();
+prodPics=[];editingId=null;render();
 }catch(e){msg.className="msg err";msg.textContent=e.message||t("errGeneric")}}
 async function redeemCode(){
 const msg=$("#code-msg");const code=$("#unlock-code").value.trim();if(!code)return;
@@ -929,15 +1005,20 @@ if(error){msg.className="msg err";msg.textContent=t("errGeneric");return}
 if(data){msg.className="msg ok";msg.textContent=t("codeOk");setTimeout(render,900)}
 else{msg.className="msg err";msg.textContent=t("codeBad")}}
 let shop=null,shopProducts=[],cart={},selCat="",searchQ="",payMethod=null,shotUrl=null;
-async function storefrontView(slug){
-$("#app").innerHTML=shopControls()+`<div class="loading">${t("loading")}</div>`;
+let cartOpen=false,prodQty=1,galIdx=0;
+async function storefrontView(slug,productId){
+const sameShop=shop&&shop.slug===slug&&shopProducts.length;
+if(!sameShop)$("#app").innerHTML=shopControls()+`<div class="loading">${t("loading")}</div>`;
 const {data}=await sb.from("shops").select("*").eq("slug",slug).maybeSingle();
 if(!data){document.title=t("shopNotFound");$("#app").innerHTML=shopControls()+`<div class="empty" style="padding-top:90px">${t("shopNotFound")}</div>`;return}
-shop=data;cart={};selCat="";searchQ="";payMethod=null;shotUrl=null;
+const keepCart=sameShop&&shop.id===data.id;
+shop=data;
+if(!keepCart){cart={};selCat="";searchQ="";payMethod=null;shotUrl=null}
 const {data:prods}=await sb.from("products").select("*").eq("shop_id",shop.id).order("created_at",{ascending:false});
 shopProducts=prods||[];
-sb.from("shop_events").insert({shop_id:shop.id,type:"view"}).then(()=>{});
-drawShop()}
+if(!keepCart)sb.from("shop_events").insert({shop_id:shop.id,type:"view"}).then(()=>{});
+if(productId){prodQty=1;galIdx=0;drawProduct(productId)}
+else drawShop()}
 function shopName(){return (lang==="ar"?(shop.name_ar||shop.name_en):(shop.name_en||shop.name_ar))||shop.slug}
 function money(n){const cur=lang==="ar"&&shop.currency==="EGP"?"جنيه":shop.currency;
 return `${(+n).toLocaleString(lang==="ar"?"ar-EG":"en-US")} ${cur}`}
@@ -954,7 +1035,7 @@ const list=shopProducts.filter(p=>(!selCat||p.category===selCat)&&
 (!searchQ||p.name.toLowerCase().includes(searchQ.toLowerCase())));
 document.title=shopName();
 const isOwner=!!(session&&shop.user_id&&session.user.id===shop.user_id);
-$("#app").innerHTML=`<div class="shop-theme standalone" style="${shopThemeStyle(shop.accent_color)}">${shopControls()}${isOwner?`<a class="backbuilder" href="#/dashboard">${t("backBuilder")}</a>`:""}
+$("#app").innerHTML=`<div class="shop-theme standalone" style="${shopThemeStyle(shop.accent_color)}">${shopControls()}${cartFabHTML()}${cartDrawerHTML()}${isOwner?`<a class="backbuilder" href="#/dashboard">${t("backBuilder")}</a>`:""}
 <div class="shophead" style="${shopHeadStyle(shop)}"><div class="wrap">
 <h1>${esc(shopName())}</h1>${shop.description?`<p>${esc(shop.description)}</p>`:""}</div></div>
 <div class="wrap">
@@ -969,20 +1050,112 @@ function gridHTML(list){
 if(!shopProducts.length)return `<div class="empty">${t("shopEmpty")}</div>`;
 if(!list.length)return `<div class="empty">—</div>`;
 const layout=(shop.is_pro&&["list","showcase"].includes(shop.layout))?shop.layout:"grid";
-return `<div class="${layout==="grid"?"pgrid":layout==="list"?"plist":"pshowcase"}">${list.map(p=>{const q=cart[p.id]||0;return `<div class="pcard ${layout}">
-${p.image_url?`<img src="${esc(p.image_url)}" alt="${esc(p.name)}" loading="lazy">`:`<div class="noimg">${esc((p.name||"?").slice(0,1))}</div>`}
+return `<div class="${layout==="grid"?"pgrid":layout==="list"?"plist":"pshowcase"}">${list.map(p=>{const q=cart[p.id]||0;const cover=productImages(p)[0];return `<div class="pcard ${layout}" onclick="openProduct('${p.id}')" role="link" aria-label="${esc(p.name)}">
+${cover?`<img src="${esc(cover)}" alt="${esc(p.name)}" loading="lazy">`:`<div class="noimg">${esc((p.name||"?").slice(0,1))}</div>`}
 <div class="body"><h3>${esc(p.name)}</h3>
 ${p.description?`<p class="desc">${esc(p.description)}</p>`:`<p class="desc"></p>`}
 <p class="pr">${money(p.price)} ${p.old_price?`<span class="old">${money(p.old_price)}</span>`:""}</p>
-${p.in_stock?(q===0?`<button class="btn small dark" style="margin-top:8px" onclick="setQty('${p.id}',1)">${t("addCart")}</button>`
-:`<div class="qty"><button onclick="setQty('${p.id}',${q-1})">−</button><b>${q}</b><button onclick="setQty('${p.id}',${q+1})">+</button></div>`)
+${p.in_stock?(q===0?`<button class="btn small dark" style="margin-top:8px" onclick="event.stopPropagation();setQty('${p.id}',1)">${t("addCart")}</button>`
+:`<div class="qty" onclick="event.stopPropagation()"><button onclick="setQty('${p.id}',${q-1})">−</button><b>${q}</b><button onclick="setQty('${p.id}',${q+1})">+</button></div>`)
 :`<span class="chip off" style="margin-top:8px">${t("outStock")}</span>`}
 </div></div>`}).join("")}</div>`}
 function drawGrid(){
 const list=shopProducts.filter(p=>(!selCat||p.category===selCat)&&
 (!searchQ||p.name.toLowerCase().includes(searchQ.toLowerCase())));
 document.getElementById("grid").innerHTML=gridHTML(list)}
-function setQty(id,q){if(q<=0)delete cart[id];else cart[id]=q;drawGrid();document.getElementById("cartzone").innerHTML=cartHTML()}
+function setQty(id,q){if(q<=0)delete cart[id];else cart[id]=q;refreshCartUI()}
+function refreshCartUI(){
+if(document.getElementById("grid"))drawGrid();
+const cz=document.getElementById("cartzone");if(cz)cz.innerHTML=cartHTML();
+const fab=document.getElementById("cartfab");if(fab)fab.outerHTML=cartFabHTML();
+const dr=document.getElementById("cartdrawer");if(dr)dr.outerHTML=cartDrawerHTML();
+const note=document.getElementById("prod-incart");
+if(note&&currentProductId)note.innerHTML=inCartHTML(currentProductId)}
+function openProduct(id){location.hash="#/s/"+encodeURIComponent(shop.slug)+"/p/"+encodeURIComponent(id)}
+let currentProductId=null;
+function inCartHTML(id){const q=cart[id]||0;
+return q?`<p class="incartnote">✓ ${q} ${t("inCart")}</p>`:""}
+const CART_SVG='<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="17.5" cy="20.5" r="1.6" fill="currentColor" stroke="none"/><path d="M2.5 3h2.2l2.5 12.2a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.3L20.5 7H6"/></svg>';
+function cartFabHTML(){const{count}=cartTotals();
+return `<button class="cartfab" id="cartfab" onclick="toggleCart(true)" aria-label="${t("yourCart")}">${CART_SVG}${count?`<span class="cartbadge">${count}</span>`:""}</button>`}
+function toggleCart(open){cartOpen=open;
+const dr=document.getElementById("cartdrawer");
+if(dr)dr.outerHTML=cartDrawerHTML();
+document.body.style.overflow=open?"hidden":""}
+function cartDrawerHTML(){
+const{sub,fee,total,count}=cartTotals();
+const items=Object.entries(cart).filter(([,q])=>q>0)
+.map(([id,q])=>({p:shopProducts.find(x=>x.id===id),q})).filter(x=>x.p);
+let hint="";
+if(shop.free_delivery_above!=null&&sub>0&&sub<+shop.free_delivery_above&&+shop.delivery_fee>0)
+hint=`<p class="hintline" style="color:var(--brand-text);font-weight:700;font-size:13px">${t("addMore")} ${money(+shop.free_delivery_above-sub)} ${t("addMore2")}</p>`;
+return `<div class="drawerwrap ${cartOpen?"open":""}" id="cartdrawer">
+<div class="drawerbg" onclick="toggleCart(false)"></div>
+<aside class="drawer" aria-label="${t("cartTitle")}">
+<div class="drawerhead"><h3>${t("cartTitle")}${count?` (${count})`:""}</h3>
+<button class="drawerclose" onclick="toggleCart(false)" aria-label="✕">✕</button></div>
+<div class="drawerbody">${items.length?items.map(({p,q})=>{const cover=productImages(p)[0];return `<div class="citem">
+${cover?`<img src="${esc(cover)}" alt="">`:`<div class="noimgthumb">${esc((p.name||"?").slice(0,1))}</div>`}
+<div class="grow"><b>${esc(p.name)}</b><br>
+<span style="color:var(--brand-text);font-weight:800">${money(p.price*q)}</span>
+<div class="qty"><button onclick="setQty('${p.id}',${q-1})">−</button><b>${q}</b><button onclick="setQty('${p.id}',${q+1})">+</button></div></div>
+<button class="rm" onclick="setQty('${p.id}',0)">${t("removeItem")}</button></div>`}).join("")
+:`<div class="empty">${t("cartEmpty")}</div>`}</div>
+${items.length?`<div class="drawerfoot"><div class="totals">
+<div class="line"><span>${t("subtotal")}</span><span>${money(sub)}</span></div>
+<div class="line"><span>${t("delFeeL")}</span><span>${fee===0?t("freeDel"):money(fee)}</span></div>${hint}
+<div class="line grand"><span>${t("total")}</span><span>${money(total)}</span></div></div>
+<button class="btn" style="width:100%;margin-top:14px" onclick="goCheckout()">${t("goCheckout")}</button></div>`:""}
+</aside></div>`}
+function goCheckout(){toggleCart(false);
+if(!document.getElementById("cartzone")){
+location.hash="#/s/"+encodeURIComponent(shop.slug);
+setTimeout(()=>{const el=document.querySelector(".checkout");if(el)el.scrollIntoView({behavior:"smooth"})},450);
+return}
+const el=document.querySelector(".checkout");
+if(el)el.scrollIntoView({behavior:"smooth"});
+else{const cz=document.getElementById("cartzone");if(cz)cz.scrollIntoView({behavior:"smooth"})}}
+function drawProduct(id){
+const p=shopProducts.find(x=>x.id===id);
+currentProductId=id;
+const isOwner=!!(session&&shop.user_id&&session.user.id===shop.user_id);
+if(!p){$("#app").innerHTML=`<div class="shop-theme standalone" style="${shopThemeStyle(shop.accent_color)}">${shopControls()}${cartFabHTML()}${cartDrawerHTML()}
+<div class="prodpage"><button class="backshop" onclick="location.hash='#/s/${esc(shop.slug)}'">← ${t("backShop")}</button>
+<div class="empty">—</div></div></div>`;return}
+document.title=p.name+" · "+shopName();
+const imgs=productImages(p);
+$("#app").innerHTML=`<div class="shop-theme standalone" style="${shopThemeStyle(shop.accent_color)}">${shopControls()}${cartFabHTML()}${cartDrawerHTML()}${isOwner?`<a class="backbuilder" href="#/dashboard">${t("backBuilder")}</a>`:""}
+<div class="prodpage">
+<button class="backshop" onclick="location.hash='#/s/${esc(shop.slug)}'">${lang==="ar"?"→":"←"} ${t("backShop")}</button>
+<div class="gallery"><div class="gtrack" id="gtrack" onscroll="galScrolled(this)">
+${imgs.length?imgs.map(u=>`<div class="gslide"><img src="${esc(u)}" alt="${esc(p.name)}"></div>`).join("")
+:`<div class="gslide"><div class="noimg">${esc((p.name||"?").slice(0,1))}</div></div>`}
+</div>${imgs.length>1?`<div class="gdots" id="gdots">${imgs.map((_,i)=>`<i class="${i===0?"on":""}"></i>`).join("")}</div>`:""}</div>
+${imgs.length>1?`<div class="gthumbs" id="gthumbs">${imgs.map((u,i)=>`<button class="${i===0?"on":""}" onclick="galGo(${i})"><img src="${esc(u)}" alt=""></button>`).join("")}</div>`:""}
+<div class="prodinfo">
+${p.category?`<span class="chip">${esc(p.category)}</span>`:""}
+<h1>${esc(p.name)}</h1>
+<p class="pr">${money(p.price)} ${p.old_price?`<span class="old">${money(p.old_price)}</span>`:""}</p>
+${p.description?`<p class="desc">${esc(p.description)}</p>`:""}
+${p.in_stock?`<div class="prodbuy">
+<div class="qty"><button onclick="prodQtyChange(-1)">−</button><b id="prod-qty">1</b><button onclick="prodQtyChange(1)">+</button></div>
+<button class="btn" onclick="addFromProduct('${p.id}')">${t("addCart")}</button></div>
+<div id="prod-incart">${inCartHTML(p.id)}</div>`
+:`<p style="margin-top:18px"><span class="chip off">${t("outStock")}</span></p>`}
+</div>
+${shop.is_pro?"":`<p class="madewith">${t("madeWith")} <a href="#/"><b>وصلة · Wasla</b></a></p>`}
+</div></div>`;
+window.scrollTo(0,0)}
+function prodQtyChange(d){prodQty=Math.max(1,prodQty+d);
+const el=document.getElementById("prod-qty");if(el)el.textContent=prodQty}
+function addFromProduct(id){setQty(id,(cart[id]||0)+prodQty);toggleCart(true)}
+function galGo(i){const tr=document.getElementById("gtrack");if(!tr)return;
+const rtl=document.documentElement.dir==="rtl";
+tr.scrollTo({left:(rtl?-1:1)*i*tr.clientWidth,behavior:"smooth"});galMark(i)}
+function galScrolled(tr){const i=Math.round(Math.abs(tr.scrollLeft)/tr.clientWidth);galMark(i)}
+function galMark(i){galIdx=i;
+document.querySelectorAll("#gdots i").forEach((d,j)=>d.classList.toggle("on",j===i));
+document.querySelectorAll("#gthumbs button").forEach((b,j)=>b.classList.toggle("on",j===i))}
 function payOptions(){
 const o=[];
 if(shop.pay_vodafone)o.push({m:"vodafone",label:t("vc"),detail:displayPaymentPhone(shop.vodafone_number),shot:true});
@@ -1076,7 +1249,8 @@ $("#app").innerHTML=header("ops")+`<div class="wrap dash">
 async function render(){
 document.documentElement.lang=lang;document.documentElement.dir=T[lang].dir;
 const hash=location.hash||"#/";
-if(hash.startsWith("#/s/"))return storefrontView(decodeURIComponent(hash.slice(4)));
+if(hash.startsWith("#/s/")){const rest=hash.slice(4);const parts=rest.split("/p/");
+return storefrontView(decodeURIComponent(parts[0]),parts[1]?decodeURIComponent(parts[1]):null)}
 document.title="وصلة | Wasla — متجرك على واتساب";
 if(hash==="#/signup"){$("#app").innerHTML=authView("signup");return}
 if(hash==="#/login"){$("#app").innerHTML=authView("login");return}
