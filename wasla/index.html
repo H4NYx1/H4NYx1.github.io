@@ -178,6 +178,40 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--bright);border-c
 .cats button{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:7px 18px;font-weight:700;color:var(--mut)}
 .cats button.sel{background:var(--bright);color:var(--onbright);border-color:var(--bright)}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:20px;padding-bottom:10px}
+@media(max-width:640px){.pgrid{grid-template-columns:1fr 1fr;gap:12px}.pgrid .pcard img,.pgrid .pcard .noimg{height:120px}.pgrid .pcard .body{padding:12px}}
+.plist{display:flex;flex-direction:column;gap:12px;padding-bottom:10px}
+.pcard.list{flex-direction:row;align-items:stretch}
+.pcard.list img,.pcard.list .noimg{width:104px;height:auto;min-height:104px;flex:none}
+.pcard.list .noimg{font-size:34px}
+.pcard.list .body{justify-content:center}
+.pshowcase{display:grid;grid-template-columns:1fr;gap:20px;padding-bottom:10px}
+.pcard.showcase img,.pcard.showcase .noimg{height:260px}
+.pcard.showcase h3{font-size:20px}
+.pcard.showcase .pr{font-size:21px}
+.layoutgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}
+.layoutopt{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:1rem;padding:12px 8px;font-weight:800;position:relative;text-align:center}
+.layoutopt.sel{border-color:var(--bright);background:var(--sel-bg)}
+.layoutopt.locked{opacity:.75}
+.probadge{position:absolute;top:8px;inset-inline-end:8px;background:var(--bright);color:var(--onbright);border-radius:99px;padding:1px 9px;font-size:11px;font-weight:900}
+.mini{height:64px;margin:0 auto 8px;max-width:92px;display:grid;gap:4px}
+.mini i{display:block;background:var(--tint);border:1.5px solid var(--bright);border-radius:6px}
+.mini-grid{grid-template-columns:1fr 1fr}
+.mini-list{grid-template-rows:repeat(3,1fr)}
+.mini-list i{position:relative}
+.mini-list i::before{content:"";position:absolute;inset-inline-start:4px;top:4px;bottom:4px;width:22px;background:var(--bright);border-radius:4px;opacity:.55}
+.mini-show{grid-template-rows:2.2fr .8fr}
+.layoutpreview{margin-top:14px;border:1px solid var(--line);border-radius:1.2rem;padding:14px;background:var(--panel)}
+.layoutpreview .lp-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.layoutpreview .lp-list{display:flex;flex-direction:column;gap:8px}
+.layoutpreview .lp-showcase{display:grid;grid-template-columns:1fr;gap:10px}
+.lpcard{background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
+.lpcard img{width:100%;height:76px;object-fit:cover;display:block;background:var(--img-bg)}
+.lpcard .lpnoimg{height:76px;display:flex;align-items:center;justify-content:center;background:var(--noimg-bg);font-size:28px;font-weight:900}
+.lpcard .lpbody{padding:9px 11px;font-size:13px}
+.lpcard .lppr{font-weight:900}
+.lp-list .lpcard{display:flex}
+.lp-list .lpcard img,.lp-list .lpcard .lpnoimg{width:64px;height:auto;min-height:64px;flex:none}
+.lp-showcase .lpcard img,.lp-showcase .lpcard .lpnoimg{height:150px}
 .pcard{background:var(--card);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden;display:flex;flex-direction:column}
 .pcard img{width:100%;height:165px;object-fit:cover;background:var(--img-bg)}
 .pcard .noimg{height:165px;display:flex;align-items:center;justify-content:center;background:var(--noimg-bg);color:var(--brand-text);font-size:44px;font-weight:900}
@@ -265,7 +299,7 @@ why2t:"من غير اشتراك شهري",why2b:"ادفع مرة واحدة بس
 why3t:"صفر عمولة على طلبات واتساب",why3b:"الفلوس بتروح مباشرة لحساب البائع.",
 free:"مجاني",freePrice:"٠ جنيه",forever:"على طول",pro:"برو",proPrice:"٩٠٠ جنيه",oneTime:"مرة واحدة بس",cardPrice:"أو 19$ بالكارت من بره مصر",
 f1:"لحد ١٢ منتج",f2:"صفحة متجر بلينك خاص بيك",f3:"أوردرات على واتساب بكل التفاصيل",f4:"فودافون كاش وإنستا باي وتيلدا وكاش عند الاستلام",f5:"رسوم توصيل وحد توصيل مجاني",f6:"من غير أي عمولة على المبيعات",
-p1:"منتجات من غير حد أقصى",p2:"من غير علامة «اتعمل بوصلة»",p3:"ألوان متجرك على ذوقك",p4:"كل مميزات المجاني",getPro:"هات برو",mostPop:"الأشهر",
+p1:"منتجات من غير حد أقصى",p2:"من غير علامة «اتعمل بوصلة»",p3:"ألوان متجرك على ذوقك",p4:"كل مميزات المجاني",p5:"تخطيطات متجر إضافية: قائمة وعرض كبير",getPro:"هات برو",mostPop:"الأشهر",
 faqH:"أسئلة بتتكرر",
 q1:"هل وصلة بتاخد عمولة على المبيعات؟",a1:"لأ، صفر عمولة. العميل بيدفعلك انت على طول — فودافون كاش أو إنستا باي أو تيلدا أو كاش عند الاستلام — والفلوس مبتعديش علينا أصلًا.",
 q2:"الأوردر بيوصلي إزاي؟",a2:"العميل بيختار منتجاته من صفحتك، وبيكتب عنوانه وطريقة الدفع، وبعدين بيضغط زرار الأوردر فبيفتح واتساب عنده برسالة جاهزة فيها كل التفاصيل مبعوتة لرقمك. انت بس بتستقبل وتجهز.",
@@ -280,7 +314,7 @@ dashH:"لوحة تحكم متجرك",planFree:"الخطة المجانية",plan
 views:"زيارة للمتجر",clicks:"أوردر اتبعت لواتساب",products:"منتج",
 settings:"بيانات المتجر",settingsHint:"دي اللي العميل هيشوفها لما يفتح لينك متجرك.",
 nameAr:"اسم المتجر بالعربي",nameEn:"اسم المتجر بالإنجليزي",slug:"لينك المتجر (حروف إنجليزي وأرقام وشرطة)",whatsapp:"رقم واتساب",phoneLocalPh:"الرقم المحلي، مثال: 01012345678",ordersGo:"الأوردرات هتوصلك على",payNumShown:"الرقم اللي هيظهر للعملاء",country:"الدولة",
-currency:"العملة",desc:"وصف قصير للمتجر",accent:"لون المتجر",headerFont:"خط اسم المتجر",headPreviewSub:"كده اسم متجرك هيظهر للعملاء",fontDefault:"الافتراضي",shopLang:"لغة صفحة المتجر",save:"احفظ",saved:"اتحفظ ✓",
+currency:"العملة",desc:"وصف قصير للمتجر",accent:"لون المتجر",layout:"تخطيط المتجر",layoutGrid:"شبكة",layoutList:"قائمة",layoutShowcase:"عرض كبير",layoutHint:"اختار شكل عرض منتجاتك للعملاء. القائمة والعرض الكبير من مميزات برو.",proBadge:"برو",headerFont:"خط اسم المتجر",headPreviewSub:"كده اسم متجرك هيظهر للعملاء",fontDefault:"الافتراضي",shopLang:"لغة صفحة المتجر",save:"احفظ",saved:"اتحفظ ✓",
 payMethods:"طرق الدفع اللي بتقبلها",payHint:"شغل بس الطرق اللي عايز العميل يدفع بيها، واكتب بياناتك جنب كل واحدة.",
 vc:"فودافون كاش",vcNum:"رقم فودافون كاش",ip:"إنستا باي",ipAddr:"عنوان إنستا باي",telda:"تيلدا",teldaUser:"يوزر تيلدا",cod:"كاش عند الاستلام",
 delivery:"التوصيل",delFee:"رسوم التوصيل (٠ = مجاني)",freeAbove:"توصيل مجاني من مبلغ (سيبه فاضي لو مفيش)",
@@ -288,7 +322,7 @@ myProducts:"منتجاتي",addProduct:"ضيف منتج",editProduct:"عدل ا�
 pCat:"التصنيف (مثال: حلويات)",pDesc:"وصف المنتج",pImg:"لينك صورة المنتج (اختياري)",pImgUp:"أو ارفع صورة",pPicture:"صورة المنتج",addPic:"📷 ضيف صورة المنتج",replacePic:"غيّر الصورة",removePic:"امسح الصورة",noPic:"لسه مفيش صورة — اضغط الزر واختار من معرض الصور أو الكاميرا",pImgUrl:"أو الصق لينك صورة",inStock:"متوفر",outStock:"خلصان",
 add:"ضيف",update:"حدث",cancel:"إلغاء",edit:"تعديل",del:"امسح",confirmDel:"متأكد إنك عايز تمسح المنتج ده؟",
 limitHit:"وصلت لحد الـ١٢ منتج في الخطة المجانية. هات برو عشان تضيف من غير حد.",
-proH:"وصلة برو",proSub:"٩٠٠ جنيه مرة واحدة، أو 19$ بالكارت. منتجات من غير حد ومن غير علامتنا على متجرك.",
+proH:"وصلة برو",proSub:"٩٠٠ جنيه مرة واحدة، أو 19$ بالكارت. منتجات من غير حد، ومن غير علامتنا على متجرك، وتخطيطات إضافية (قائمة وعرض كبير).",
 payWith:"ادفع بإيه؟",amount:"المبلغ",sendTo:"ابعت على",recipient:"اسم المستلم (اتأكد منه قبل ما تبعت)",openPayLink:"افتح لينك الدفع",
 afterPay:"بعد ما تحول، ارفع سكرين شوت التحويل واكتب إيميل حسابك، وهنراجع ونفعّل لك برو على حسابك.",
 shot:"سكرين شوت التحويل",accEmail:"إيميل حسابك في وصلة",submitProof:"ابعت إثبات الدفع",
@@ -322,7 +356,7 @@ why2t:"من غير اشتراك شهري",why2b:"ادفع مرة واحدة بس
 why3t:"صفر عمولة على طلبات واتساب",why3b:"الفلوس بتروح مباشرة لحساب البائع.",
 free:"Free",freePrice:"EGP 0",forever:"forever",pro:"Pro",proPrice:"EGP 900",oneTime:"one-time",cardPrice:"or $19 by card from outside Egypt",
 f1:"Up to 12 products",f2:"WhatsApp checkout",f3:"Arabic + English",f4:"Wasla branding",f5:"Delivery fee + free-delivery threshold",f6:"0% commission on sales",
-p1:"Unlimited products",p2:"No branding",p3:"Custom colours",p4:"No subscription ever",getPro:"Get Pro",mostPop:"Most popular",
+p1:"Unlimited products",p2:"No branding",p3:"Custom colours",p4:"No subscription ever",p5:"Extra store layouts: List & Showcase",getPro:"Get Pro",mostPop:"Most popular",
 faqH:"Common questions",
 q1:"Does Wasla take a commission on sales?",a1:"No — 0% commission. The customer pays you directly (Vodafone Cash, InstaPay, Telda, or cash on delivery) and the money never passes through us.",
 q2:"How does the order reach me?",a2:"The customer picks products on your page, adds their address and payment method, then taps order — WhatsApp opens on their phone with a ready-made message containing everything, sent to your number. You just receive and prepare.",
@@ -337,7 +371,7 @@ dashH:"Your shop dashboard",planFree:"Free plan",planPro:"Pro plan ✓",yourLink
 views:"Shop views",clicks:"WhatsApp orders started",products:"products",
 settings:"Shop details",settingsHint:"This is what customers see when they open your shop link.",
 nameAr:"Shop name (Arabic)",nameEn:"Shop name (English)",slug:"Shop link name (letters, numbers, dashes)",whatsapp:"WhatsApp number",phoneLocalPh:"Local number, e.g. 01012345678",ordersGo:"Orders go to",payNumShown:"Number shown to buyers",country:"Country",
-currency:"Currency",desc:"Short shop description",accent:"Shop colour",headerFont:"Shop name font",headPreviewSub:"This is how your shop name will look",fontDefault:"Default",shopLang:"Shop page language",save:"Save",saved:"Saved ✓",
+currency:"Currency",desc:"Short shop description",accent:"Shop colour",layout:"Store layout",layoutGrid:"Grid",layoutList:"List",layoutShowcase:"Showcase",layoutHint:"Choose how your products look to customers. List and Showcase are Pro layouts.",proBadge:"Pro",headerFont:"Shop name font",headPreviewSub:"This is how your shop name will look",fontDefault:"Default",shopLang:"Shop page language",save:"Save",saved:"Saved ✓",
 payMethods:"Payment methods you accept",payHint:"Turn on only the methods you want customers to pay with, and add your details next to each.",
 vc:"Vodafone Cash",vcNum:"Vodafone Cash number",ip:"InstaPay",ipAddr:"InstaPay address",telda:"Telda",teldaUser:"Telda username",cod:"Cash on delivery",
 delivery:"Delivery",delFee:"Delivery fee (0 = free)",freeAbove:"Free delivery above amount (leave empty if none)",
@@ -345,7 +379,7 @@ myProducts:"My products",addProduct:"Add product",editProduct:"Edit product",pNa
 pCat:"Category (e.g. Sweets)",pDesc:"Product description",pImg:"Product image link (optional)",pImgUp:"or upload an image",pPicture:"Product picture",addPic:"📷 Add product picture",replacePic:"Replace picture",removePic:"Remove picture",noPic:"No picture yet — tap the button to pick from your gallery or camera",pImgUrl:"or paste an image link",inStock:"In stock",outStock:"Sold out",
 add:"Add",update:"Update",cancel:"Cancel",edit:"Edit",del:"Delete",confirmDel:"Delete this product for good?",
 limitHit:"You've reached the 12-product free limit. Get Pro to add unlimited products.",
-proH:"Wasla Pro",proSub:"EGP 900 one-time, or $19 by card. Unlimited products and no Wasla branding on your shop.",
+proH:"Wasla Pro",proSub:"EGP 900 one-time, or $19 by card. Unlimited products, no Wasla branding, and extra List & Showcase layouts.",
 payWith:"How do you want to pay?",amount:"Amount",sendTo:"Send to",recipient:"Recipient name (check it before sending)",openPayLink:"Open payment link",
 afterPay:"After you transfer, upload the payment screenshot and your account email. We'll review it and activate Pro on your account.",
 shot:"Payment screenshot",accEmail:"Your Wasla account email",submitProof:"Submit payment proof",
@@ -570,7 +604,7 @@ function footer(){return `<footer><div class="wrap">
 <p>${t("footTag")}</p><p style="margin-top:6px">© 2026 Wasla · وصلة · ${t("rights")} · <a href="https://www.instagram.com/wasla_seller" target="_blank" rel="noopener">@wasla_seller</a></p></div></footer>`}
 async function doLogout(){await sb.auth.signOut();session=null;myShop=null;location.hash="#/";render()}
 function proChooserHTML(prefix){
-return `<div class="payopts" id="${prefix}-opts">
+return `<p style="font-weight:700;color:var(--brand-text);margin:10px 0">✓ ${t("p1")} · ✓ ${t("p2")} · ✓ ${t("p3")} · ✓ ${t("p5")}</p><div class="payopts" id="${prefix}-opts">
 <button class="payopt" data-m="instapay" onclick="pickPro('${prefix}','instapay')">${t("ip")}<br><small>${PRO.egp} ${lang==="ar"?"جنيه":"EGP"}</small></button>
 <button class="payopt" data-m="vodafone" onclick="pickPro('${prefix}','vodafone')">${t("vc")}<br><small>${PRO.egp} ${lang==="ar"?"جنيه":"EGP"}</small></button>
 <button class="payopt" data-m="telda" onclick="pickPro('${prefix}','telda')">${t("telda")}<br><small>${PRO.egp} ${lang==="ar"?"جنيه":"EGP"}</small></button>
@@ -655,7 +689,7 @@ ${[1,2,3].map(i=>`<div class="card"><div class="steprow"><span class="stepicon">
 <a class="btn ghost" href="${startHref()}">${t("startFree")}</a></div>
 <div class="card pro"><h3>${t("pro")}</h3>
 <p class="price">${t("proPrice")} <small>${t("oneTime")}</small></p><p style="opacity:.85;font-size:14px">${t("cardPrice")}</p>
-<ul><li>${t("p1")}</li><li>${t("p2")}</li><li>${t("p3")}</li><li>${t("p4")}</li></ul>
+<ul><li>${t("p1")}</li><li>${t("p2")}</li><li>${t("p3")}</li><li>${t("p5")}</li><li>${t("p4")}</li></ul>
 <div class="egypt-note">${t("egyptNote")}</div>
 <a class="btn" style="margin-top:24px" href="${session?"#/dashboard":"#/signup"}">${t("getPro")} — ${t("proPrice")}</a></div>
 </div></div></section>
@@ -712,7 +746,7 @@ const {data:prods}=await sb.from("products").select("*").eq("shop_id",myShop.id)
 dashProducts=prods||[];
 const {data:evs}=await sb.from("shop_events").select("type").eq("shop_id",myShop.id);
 const views=(evs||[]).filter(e=>e.type==="view").length,clicks=(evs||[]).filter(e=>e.type==="whatsapp_click").length;
-const s=myShop,shopUrl=location.origin+location.pathname+"#/s/"+s.slug;
+const s=myShop,curLayout=(s.is_pro&&["list","showcase"].includes(s.layout))?s.layout:"grid",shopUrl=location.origin+location.pathname+"#/s/"+s.slug;
 $("#app").innerHTML=header("builder")+`<div class="wrap dash">
 <h2>${t("dashH")}</h2><p><span class="chip">${s.is_pro?t("planPro"):t("planFree")}</span> <span style="color:var(--mut)">${esc(session.user.email)}</span></p>
 <div class="panel"><h3>${t("yourLink")}</h3>
@@ -736,6 +770,10 @@ $("#app").innerHTML=header("builder")+`<div class="wrap dash">
 <div><label>${t("headerFont")}</label><input type="hidden" id="f-header-font" value="${esc(s.header_font||"default")}">
 <div class="fontgrid">${HEADER_FONTS.map(f=>`<button type="button" class="fontopt ${(s.header_font||"default")===f.id?"sel":""}" data-font="${f.id}" style="font-family:${f.family}" onclick="pickHeaderFont('${f.id}')">${f.id==="default"?t("fontDefault"):f.name}</button>`).join("")}</div></div></div>
 <div class="headpreview" id="head-preview"><b id="head-preview-name"></b><span>${t("headPreviewSub")}</span></div>
+<label>${t("layout")}</label><p class="hint">${t("layoutHint")}</p>
+<input type="hidden" id="f-layout" value="${curLayout}">
+<div class="layoutgrid">${[["grid","layoutGrid"],["list","layoutList"],["showcase","layoutShowcase"]].map(([id,key])=>{const locked=!s.is_pro&&id!=="grid";return `<button type="button" class="layoutopt ${curLayout===id?"sel":""} ${locked?"locked":""}" data-layout="${id}" onclick="pickLayout('${id}')">${locked?`<span class="probadge">${t("proBadge")}</span>`:""}<span class="mini mini-${id==="grid"?"grid":id==="list"?"list":"show"}"><i></i><i></i>${id==="grid"?"<i></i><i></i>":id==="list"?"<i></i>":""}</span>${t(key)}</button>`}).join("")}</div>
+<div class="layoutpreview" id="layout-preview"></div>
 <button class="btn dark" style="margin-top:18px" onclick="saveSettings()">${t("save")}</button>
 <div class="msg" id="set-msg"></div></div>
 
@@ -775,7 +813,7 @@ ${phoneFieldHTML("f-vc-num",s.vodafone_number,"payment")}</div>
 <button class="btn ghost" id="p-cancel" style="display:none" onclick="resetProdForm()">${t("cancel")}</button></div>
 <div class="msg" id="prod-msg"></div></div>
 
-${s.is_pro?"":`<div class="panel"><h3>${t("proH")}</h3><p class="hint">${t("proSub")}</p>
+${s.is_pro?"":`<div class="panel" id="pro-panel"><h3>${t("proH")}</h3><p class="hint">${t("proSub")}</p>
 <p style="font-weight:800;color:var(--brand-text)">${t("payWith")}</p>${proChooserHTML("dashpro")}
 <label style="margin-top:22px">${t("haveCode")}</label>
 <div class="copyrow"><input id="unlock-code" placeholder="${t("codePh")}" dir="ltr">
@@ -793,6 +831,18 @@ function pickHeaderFont(id){
 document.getElementById("f-header-font").value=id;
 document.querySelectorAll(".fontopt").forEach(b=>b.classList.toggle("sel",b.dataset.font===id));
 updateHeadPreview()}
+function pickLayout(id){
+if(myShop&&!myShop.is_pro&&id!=="grid"){const pp=document.getElementById("pro-panel");if(pp)pp.scrollIntoView({behavior:"smooth",block:"start"});return}
+document.getElementById("f-layout").value=id;
+document.querySelectorAll(".layoutopt").forEach(b=>b.classList.toggle("sel",b.dataset.layout===id));
+updateLayoutPreview()}
+function updateLayoutPreview(){
+const box=document.getElementById("layout-preview");if(!box)return;
+const layout=document.getElementById("f-layout").value;
+const accent=document.getElementById("f-accent")?document.getElementById("f-accent").value:"#004E2A";
+const items=(dashProducts||[]).slice(0,layout==="showcase"?2:3);
+const samples=items.length?items:[{name:lang==="ar"?"منتج ١":"Product 1",price:100},{name:lang==="ar"?"منتج ٢":"Product 2",price:150},{name:lang==="ar"?"منتج ٣":"Product 3",price:200}].slice(0,layout==="showcase"?2:3);
+box.innerHTML=`<div class="lp-${layout}">${samples.map(p=>`<div class="lpcard">${p.image_url?`<img src="${esc(p.image_url)}" alt="">`:`<div class="lpnoimg" style="color:var(--brand-text)">${esc((p.name||"?").slice(0,1))}</div>`}<div class="lpbody"><b>${esc(p.name)}</b><br><span class="lppr" style="color:var(--brand-text)">${p.price} ${esc(myShop?myShop.currency:"EGP")}</span></div></div>`).join("")}</div>`}
 function updateHeadPreview(){
 const box=document.getElementById("head-preview");if(!box)return;
 const accent=document.getElementById("f-accent").value;
@@ -800,13 +850,13 @@ const font=document.getElementById("f-header-font").value;
 const name=(lang==="ar"?document.getElementById("f-name-ar").value:document.getElementById("f-name-en").value)
 ||document.getElementById("f-name-ar").value||document.getElementById("f-name-en").value||"Wasla · وصلة";
 box.style.cssText=shopHeadStyle({accent_color:accent,header_font:font});
-document.getElementById("head-preview-name").textContent=name}
+document.getElementById("head-preview-name").textContent=name;updateLayoutPreview()}
 async function saveSettings(){
 const msg=$("#set-msg");
 const upd={name_ar:$("#f-name-ar").value.trim(),name_en:$("#f-name-en").value.trim(),
 slug:$("#f-slug").value.trim().toLowerCase(),whatsapp:readPhoneField("f-wa"),
 currency:$("#f-cur").value,language:$("#f-lang").value,description:$("#f-desc").value.trim(),
-accent_color:$("#f-accent").value,header_font:$("#f-header-font").value};
+accent_color:$("#f-accent").value,header_font:$("#f-header-font").value,layout:(myShop.is_pro&&["list","showcase"].includes($("#f-layout").value))?$("#f-layout").value:"grid"};
 const {error}=await sb.from("shops").update(upd).eq("id",myShop.id);
 if(error){msg.className="msg err";msg.textContent=error.message;return}
 msg.className="msg ok";msg.textContent=t("saved");await loadMyShop();setTimeout(render,700)}
@@ -918,7 +968,8 @@ ${shop.is_pro?"":`<p class="madewith">${t("madeWith")} <a href="#/"><b>وصلة 
 function gridHTML(list){
 if(!shopProducts.length)return `<div class="empty">${t("shopEmpty")}</div>`;
 if(!list.length)return `<div class="empty">—</div>`;
-return `<div class="pgrid">${list.map(p=>{const q=cart[p.id]||0;return `<div class="pcard">
+const layout=(shop.is_pro&&["list","showcase"].includes(shop.layout))?shop.layout:"grid";
+return `<div class="${layout==="grid"?"pgrid":layout==="list"?"plist":"pshowcase"}">${list.map(p=>{const q=cart[p.id]||0;return `<div class="pcard ${layout}">
 ${p.image_url?`<img src="${esc(p.image_url)}" alt="${esc(p.name)}" loading="lazy">`:`<div class="noimg">${esc((p.name||"?").slice(0,1))}</div>`}
 <div class="body"><h3>${esc(p.name)}</h3>
 ${p.description?`<p class="desc">${esc(p.description)}</p>`:`<p class="desc"></p>`}
