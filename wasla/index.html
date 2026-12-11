@@ -1265,7 +1265,7 @@ const payload={_subject:`New order — ${shopName}`,_template:"table",_captcha:"
 [t("orderContact").replace(/:$/,"")]:formatFullPhone(contactNorm),
 _honey:document.getElementById("co-honeypot")?.value||""};
 if(shotUrl&&(sel.m==="vodafone"||sel.m==="instapay"))payload[t("orderShot").replace(/:$/,"")]=shotUrl;
-const r=await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(shop.order_email)}`,{method:"POST",
+const r=await fetch(`https://formsubmit.co/ajax/${shop.order_email}`,{method:"POST",
 headers:{"Content-Type":"application/json","Accept":"application/json"},
 body:JSON.stringify(payload)});
 const data=await r.json().catch(()=>({}));
